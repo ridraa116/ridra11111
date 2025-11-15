@@ -12,7 +12,7 @@ class Stack():
             print("Stack penuh! Tidak bisa push data.")
             return False
         else:
-            self.top = self.top + 1
+            self.top = self.top + 2
             self.items[self.top] = x
             return True
            
